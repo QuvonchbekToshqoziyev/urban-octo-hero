@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.TeleQR" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_green</item>
+        <item name="colorPrimaryVariant">@color/purple_dark</item>
+        <item name="colorOnPrimary">#05140C</item>
+        <item name="colorSecondary">@color/accent_cyan</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="android:statusBarColor">@color/nav_dark</item>
+        <item name="android:navigationBarColor">@color/nav_dark</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.Hero.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.Hero.Dialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_dialog_surface</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorPrimary">@color/accent_green</item>
+        <item name="colorSecondary">@color/accent_cyan</item>
+    </style>
+</resources>

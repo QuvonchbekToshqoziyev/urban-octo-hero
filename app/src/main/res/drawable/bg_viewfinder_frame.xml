@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Top-Left Corner Bracket -->
+    <path
+        android:pathData="M4,46 L4,18 Q4,4 18,4 L46,4"
+        android:strokeWidth="4.5"
+        android:strokeColor="#00E676"
+        android:strokeLineCap="round" />
+
+    <!-- Top-Right Corner Bracket -->
+    <path
+        android:pathData="M194,4 L222,4 Q236,4 236,18 L236,46"
+        android:strokeWidth="4.5"
+        android:strokeColor="#00E676"
+        android:strokeLineCap="round" />
+
+    <!-- Bottom-Left Corner Bracket -->
+    <path
+        android:pathData="M4,194 L4,222 Q4,236 18,236 L46,236"
+        android:strokeWidth="4.5"
+        android:strokeColor="#00E676"
+        android:strokeLineCap="round" />
+
+    <!-- Bottom-Right Corner Bracket -->
+    <path
+        android:pathData="M194,236 L222,236 Q236,236 236,222 L236,194"
+        android:strokeWidth="4.5"
+        android:strokeColor="#00E676"
+        android:strokeLineCap="round" />
+
+    <!-- Subtle Center Crosshair -->
+    <path
+        android:pathData="M112,120 L128,120 M120,112 L120,128"
+        android:strokeWidth="1.5"
+        android:strokeColor="#6600E676"
+        android:strokeLineCap="round" />
+</vector>

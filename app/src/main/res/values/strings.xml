@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Hero Lite</string>
+    <string name="start_overlay">Enable Floating Scanner</string>
+    <string name="stop_overlay">Disable Floating Scanner</string>
+    <string name="permission_required">Camera permission is required</string>
+    <string name="grant_overlay">Grant Draw Over Apps Permission</string>
+    <string name="grant_camera">Grant Camera Permission</string>
+    <string name="overlay_running">Scanner Active</string>
+    <string name="tap_to_scan">Point at distant QR screens and pinch to zoom</string>
+</resources>

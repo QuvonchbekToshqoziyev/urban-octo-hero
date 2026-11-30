@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bubbleRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/ivBubbleIcon"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/bg_floating_bubble"
+        android:contentDescription="TeleQR Floating Bubble"
+        android:elevation="12dp"
+        android:padding="13dp"
+        android:scaleType="centerInside"
+        android:src="@android:drawable/ic_menu_camera"
+        app:tint="#000000" />
+
+</FrameLayout>
